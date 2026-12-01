@@ -1,0 +1,8 @@
+appId: com.example.maestrotodo
+name: Empty input does not add a todo
+---
+- launchApp:
+    clearState: true
+- tapOn:
+    id: "add-button"
+- assertVisible: "No todos yet"

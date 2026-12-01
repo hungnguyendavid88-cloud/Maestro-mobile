@@ -1,0 +1,15 @@
+appId: com.example.maestrotodo
+name: Add a todo and complete it
+---
+- launchApp:
+    clearState: true
+- assertVisible: "No todos yet"
+- tapOn:
+    id: "todo-input"
+- inputText: "Buy milk"
+- tapOn:
+    id: "add-button"
+- assertVisible: "○ Buy milk"
+- assertNotVisible: "No todos yet"
+- tapOn: "○ Buy milk"
+- assertVisible: "✓ Buy milk"
